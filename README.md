@@ -195,5 +195,5 @@ This project is not licensed yet, but it will most probably be licensed under th
 
 ## Contact
 
-For questions or suggestions, feel free to open an issue or contact [anupsingh04](https://github.com/anupsingh04).
+For questions or suggestions, feel free to open an issue or contact [sakshamsingh270804](https://github.com/sakshamsingh270804).
 
